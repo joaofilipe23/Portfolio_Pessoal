@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>João Filipe Arruda | Portfólio</title>
+</head>
+
+<body>
+    <div class="particulas" ></div>
+    
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menu-link">Contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+        <img src="./img/foto_perfil_joao.jpg" alt="Foto de João Filipe" class="foto-perfil">
+        <h1>João Filipe Arruda</h1>
+        <p class="cabecalho-sub-titulo">Estudante de Ciencias da Computação</p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Olá! Sou João Filipe, estudante de Ciências da Computação na CESAR School, apaixonado por tecnologia, programação e desenvolvimento de projetos. Atualmente, venho desenvolvendo minhas habilidades principalmente em Python, HTML, CSS, JavaScript e C++, buscando evoluir constantemente como desenvolvedor.
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+
+            <a href="projeto-alo-recife.html" class="projetos-card">
+                <img src="./img/alo_recife_585x368.png" alt="Totem gamificado do projeto Alo Recife" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">Alo Recife</h3>
+                    <p class="paragrafo-projeto">Transformando as ruas da cidade! 
+                    Reaproveitamos a carcaça dos antigos orelhões para criar totens gamificados interativos. Uma nova forma de vivenciar o turismo no Recife.
+                    </p>
+                    <span class="projetos-ver-mais">Ver detalhes →</span>
+                </div>
+            </a>
+
+            <a href="projeto-sentinelalog.html" class="projetos-card">
+                <img src="./img/sentinelalog_585x368.png" alt="Tela do projeto SentinelaLog" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">SentinelaLog</h3>
+                    <p class="paragrafo-projeto">O SentinelaLog é um sistema desenvolvido em Python para monitorar
+                    acessos em laboratórios de informática escolares, identificar comportamentos suspeitos e gerar alerta de segurança.</p>
+                    <span class="projetos-ver-mais">Ver detalhes →</span>
+                </div>
+            </a>
+
+            <a href="projeto-dungeon-runaway.html" class="projetos-card">
+                <img src="./img/Confronto_no_Calabouço_Sombrio.png" alt="Tela de luta do jogo Dungeon Runaway" class="projetos-imagem">
+                <div class="caixa-texto-projeto">
+                    <h3 class="info-projetos">Dungeon Runaway</h3>
+                    <p class="paragrafo-projeto">Dungeon Runaway é um jogo de aventura em pixel art no qual o jogador explora uma masmorra repleta de desafios, inimigos e chefes.</p>
+                    <span class="projetos-ver-mais">Ver detalhes →</span>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Entre em contato</h2>
+        <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+            <div class="grupo-form">
+                <input class="campo-form" placeholder="Nome" id="nome">
+            </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua Mensagem" rows="5" id="mensagem"></textarea>
+            </div>
+
+            <button type="submit" class="botao-form">Enviar Whatsapp</button>
+        </form>
+    </section>
+
+    <script>
+        function enviarWhats(event){
+            event.preventDefault()
+
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5581999275400';
+
+            const texto = `Olá! Me chamo ${nome}, ${mensagem}`
+            const msgFormatada = encodeURIComponent(texto)
+
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`
+
+            console.log(url)
+
+            window.open(url, '_blank')
+        }
+    </script>
+</body>
+
+</html>
