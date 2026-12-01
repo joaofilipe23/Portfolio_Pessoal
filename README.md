@@ -1,6 +1,3 @@
-# Portfolio_Pessoal
-Meu portfólio pessoal feito com HTML, CSS e JavaScript, com projetos, sobre mim e contato direto via WhatsApp.
-
 # Portfólio | João Filipe Arruda
 
 Portfólio pessoal de João Filipe, estudante de Ciência da Computação na CESAR School, desenvolvido com **HTML, CSS e JavaScript**.
